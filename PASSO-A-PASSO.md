@@ -11,7 +11,7 @@ Você vai montar, do zero e na sua VPS, um bot de Telegram que recebe seus pedid
 Sêo 9 etapas. Cada uma termina com um teste e a **saída esperada**. Dá para testar tudo sem bot real, com o **Telegram falso** (`ferramentas/telegram_falso.py`), e só no fim ligar o bot de verdade.
 
 O arquivo completo de cada etapa (gabarito) está em `etapas/NN-nome/bot.py` no repositório
-`https://github.com/linnoff88-dev/telegram-vps-passo-a-passo`.
+`https://github.com/linnoff88-dev/arckhe-telegram-vps-passo-a-passo`.
 
 > Testado no Ubuntu 24.04. Só biblioteca padrêo do Python 3. Nada de `pip install`. Nada de API paga: o Claude Code roda pela assinatura.
 

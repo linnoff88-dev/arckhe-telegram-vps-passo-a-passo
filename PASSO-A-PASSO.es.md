@@ -15,7 +15,7 @@ Las protecciones están en el **código**, no en el pedido:
 Son 9 etapas. Cada una termina con una prueba y la **salida esperada**. Puedes probar todo sin un bot real, con el **Telegram falso** (`ferramentas/telegram_falso.py`), y conectar el bot de verdad solo al final.
 
 El archivo completo de cada etapa (solución) está en `etapas/NN-nome/bot.py` en el repositorio
-`https://github.com/linnoff88-dev/telegram-vps-passo-a-passo`.
+`https://github.com/linnoff88-dev/arckhe-telegram-vps-passo-a-passo`.
 
 > Probado en Ubuntu 24.04. Solo usa la biblioteca estándar de Python 3. Nada de `pip install`. Nada de API de pago: Claude Code funciona con la suscripción.
 
