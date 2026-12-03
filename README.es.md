@@ -79,4 +79,4 @@ Consulta [CLAUDE.md](CLAUDE.md).
 
 ---
 
-Hecho en [ARCKHÉ AI](https://ARCKHÉ AI): contenido abierto y gratuito.
+Hecho en [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/): contenido abierto y gratuito.

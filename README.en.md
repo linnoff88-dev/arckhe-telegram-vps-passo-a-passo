@@ -79,4 +79,4 @@ See [CLAUDE.md](CLAUDE.md).
 
 ---
 
-Made at [ARCKHÉ AI](https://ARCKHÉ AI) — free and open content.
+Made at [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) — free and open content.
