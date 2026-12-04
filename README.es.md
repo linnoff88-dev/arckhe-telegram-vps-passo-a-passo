@@ -1,6 +1,6 @@
 # Telegram VPS remoto — guía paso a paso
 
-[![Bot en tu VPS — guía paso a paso](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-telegram-vps-passo-a-passo/guia/es/)
+[![Bot en tu VPS — guía paso a paso](https://linnoff88-dev.github.io/arckhe-telegram-vps-passo-a-passo/guia/)](https://linnoff88-dev.github.io/arckhe-telegram-vps-passo-a-passo/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
