@@ -79,4 +79,4 @@ Ver [CLAUDE.md](CLAUDE.md).
 
 ---
 
-Feito no [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-telegram-vps-passo-a-passo) — conteúdo aberto e gratuito.
+Feito no [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-telegram-vps-passo-a-passo/) — conteúdo aberto e gratuito.
